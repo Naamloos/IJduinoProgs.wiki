@@ -1,12 +1,12 @@
-Welcome to the IJduinoProgs wiki!
+#Welcome to the IJduinoProgs wiki!
 
-In this wiki we will post information about some of the programs, how to use them and how they came to be :smiley:  
-More wiki info coming soon.
+This wiki will tell you about all our programs, how they came to be, and how to use it.
 
-Games:  
+
+##Games:  
 [Flappy BirDT](https://github.com/DroidTeamDev/IJduinoProgs/wiki/Flappy-BirDT)
 
-Animations:  
+##Animations:  
 
 
-Other:  
+##Other:  
